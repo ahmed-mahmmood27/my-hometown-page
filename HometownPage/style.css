@@ -1,0 +1,187 @@
+* {
+        box-sizing: border-box;
+}
+
+    
+body {
+    margin: 0;
+    text-align: center;
+    font-family: serif;
+    font-weight: 600;
+    font-style: normal; 
+    overflow-x: hidden; 
+}
+.header {
+    background-image: url(images/coverImg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #eed5b3;
+    text-shadow: 0 0 5px black;
+    font-size: 2rem;
+    margin-bottom: 0;
+    border-top: 1px thin black;
+    border-radius: 20px 20px 0 0;
+}
+
+.header h1 {
+    background-color: #532E25;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 3px;
+    font-size: 1.5em;
+}
+.header h4 {
+    background-color: #352A22;
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-size: 0.9em;
+}
+.images {
+    max-width: 150px;
+    height: 150px;
+    border: 1px solid;
+    border-radius: 50%;
+}
+.activity-section {
+    display: flex;
+    justify-content: center;
+    background-color: #f5f5f5d7;
+    margin: auto;
+    
+}
+#top-heading {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin: 0;
+    background-color: #f5f5f5d7;
+    text-shadow: 0 0 1px black;
+    font-size: 1.5rem;
+}
+.activity {
+    margin: 20px;
+    max-width: 100%;
+    text-shadow: 0 0 1px black;
+}
+.activity p , .card p {
+    font-weight: lighter;
+}
+.card img {
+    max-width: 150px;
+    height: auto;
+    border: 1px thin black;
+    border-radius: 5px;
+}
+.card {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    background-color: #97d6e6;
+    width: 30%;
+    max-width: 500px;
+    margin: 20px auto;
+    border-bottom: 10px solid #d630c8;
+    border-radius: 8px;
+}
+.card div {
+   margin-left: 0;
+   height: 200px;
+   width: 100%;
+}
+.page-border {
+    border: 10px solid #f0dedef3;
+    border-radius: 30px;
+    padding: 0;
+}
+
+/* ========================= */
+/* MOBILE RESPONSIVE DESIGN  */
+/* ========================= */
+
+/* Tablets */
+@media (max-width: 768px) {
+    .header {
+        font-size: 1.5rem;
+        min-height: 50vh;
+    }
+
+    .images {
+        width: 120px;
+        height: 120px;
+    }
+
+    .card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card div {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .card img {
+        width: 100px;
+    }
+
+    .page-border {
+        border-width: 8px;
+        border-radius: 30px;
+        padding: 0;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+    .header {
+        font-size: 1.2rem;
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 1.2em;
+    }
+
+    .header h4 {
+        font-size: 0.8em;
+    }
+
+    .activity-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .activity {
+        margin: 15px 10px;
+    }
+
+    .images {
+        width: 100px;
+        height: 100px;
+    }
+
+    .card {
+        width: 70%;
+        padding: 10px;
+    }
+
+    .card img {
+        width: 100px;
+    }
+
+    .page-border {
+        border-width: 8px;
+        border-radius: 30px;
+        padding: 0;
+    }
+}
